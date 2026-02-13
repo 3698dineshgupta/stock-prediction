@@ -1,0 +1,22 @@
+# Web Framework
+Flask==3.0.0
+Werkzeug==3.0.1
+
+# Machine Learning
+tensorflow==2.15.0
+scikit-learn==1.3.2
+numpy==1.24.3
+pandas==2.1.4
+
+# Model Persistence
+joblib==1.3.2
+
+# API and Data Fetching
+requests==2.31.0
+python-dotenv==1.0.0
+
+# Visualization (for training)
+matplotlib==3.8.2
+
+# Optional: For better performance
+# gunicorn==21.2.0  # Production server
